@@ -1,12 +1,8 @@
-![LASU's Banner](https://github.com/lasu-science/lasu-science.github.io/blob/5b5f1a14285b8180cb44f36cb8c2eda11853817b/archivos/logo/banner.png)
+Nuestra empresa emerge con una misión clara: posicionar a Latinoamérica como actor serio, riguroso y visionario en la ciencia y la tecnología aeroespacial, compartiendo información de la ciencia detrás de la ingeniería y viceversa, con la misma filosofía: la planificación y la redundancia son claves.
 
-# LASU — Unión Científica Latinoamericana
+Nos presentamos como una empresa y red internacional de ingenieros, investigadores, analistas y científicos que combina el respeto por los métodos clásicos con la innovación de vanguardia, avanzando con disciplina, criterio y ambición estratégica. Desarrollamos investigación aplicada, teorías físicas, sistemas aeroespaciales y proyectos de alto impacto con una sola premisa: el conocimiento no se improvisa, se construye con precisión, constancia y visión a largo plazo. Buscamos iniciar colaboración institucional para fortalecer el desarrollo en esta temprana etapa inicial y compartir conocimientos que impulsen el avance de nuevos proyectos.
 
-LASU emerge con una misión clara: posicionar a Latinoamérica como actor serio, riguroso y visionario en la ciencia y la tecnología aeroespacial, compartiendo información de la ciencia detrás de la ingeniería y viceversa, con la misma filosofía: la planificación y la redundancia son claves.
-
-Nos presentamos como una comunidad abierta de ingenieros, investigadores, analistas y científicos que combina el respeto por los métodos clásicos con la innovación de vanguardia, avanzando con disciplina, criterio y ambición estratégica. Desarrollamos investigación aplicada, teorías físicas, sistemas aeroespaciales y proyectos de alto impacto con una sola premisa: el conocimiento no se improvisa, se construye con precisión, constancia y visión a largo plazo. LASU busca iniciar colaboración institucional para fortalecer el desarrollo en esta temprana etapa inicial y compartir conocimientos que impulsen el avance de nuevos proyectos. A su vez, cuando los cimientos tecnológicos estén en condiciones, aspiraremos a construir vínculos con agencias como la NASA, ESA y CNSA, con la idea de avanzar hacia innovaciones de mayor alcance y abrir puertas a una cooperación internacional real.
-
-Para conocer más sobre LASU, explora la documentación oficial en la [Wiki](https://github.com/lasu-science/lasu-science.github.io/wiki).
+Para conocer más sobre nosotros, explora la documentación oficial en la [Wiki](https://github.com/lasu-science/lasu-science.github.io/wiki).
 
 <hr>
 
